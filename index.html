@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jay Mehta & Co. | Chartered Accountants</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Outfit',sans-serif;
+background:#071120;
+color:white;
+overflow-x:hidden;
+}
+
+:root{
+--blue:#0A84FF;
+--green:#16C60C;
+--light:#42ff87;
+}
+
+.container{
+width:92%;
+max-width:1320px;
+margin:auto;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+a{
+text-decoration:none;
+}
+
+section{
+padding:100px 0;
+position:relative;
+}
+
+/* BACKGROUND */
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+background-size:50px 50px;
+z-index:-2;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:450px;
+height:450px;
+background:#16C60C;
+filter:blur(120px);
+right:-150px;
+bottom:-150px;
+opacity:0.2;
+z-index:-1;
+}
+
+/* GLASS */
+
+.glass{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+backdrop-filter:blur(18px);
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+z-index:999;
+padding:16px 0;
+background:rgba(7,17,32,0.88);
+backdrop-filter:blur(20px);
+border-bottom:1px solid rgba(255,255,255,0.06);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+
+.logo-group{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-box{
+width:74px;
+height:74px;
+background:white;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:8px;
+overflow:hidden;
+}
+
+.logo-box img{
+width:100%;
+height:100%;
+object-fit:contain;
+}
+
+.nav-links{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+font-weight:500;
+font-size:16px;
+}
+
+.nav-buttons{
+display:flex;
+gap:14px;
+}
+
+.btn{
+padding:15px 28px;
+border-radius:60px;
+font-weight:700;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+transition:0.4s;
+border:none;
+cursor:pointer;
+}
+
+.btn-primary{
+background:linear-gradient(135deg,var(--blue),var(--green));
+color:white;
+}
+
+.btn-outline{
+border:1px solid rgba(255,255,255,0.15);
+color:white;
+background:transparent;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding-top:140px;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1.1fr 0.9fr;
+gap:70px;
+align-items:center;
+}
+
+.hero-badge{
+display:inline-block;
+padding:12px 24px;
+border-radius:50px;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:72px;
+line-height:1.05;
+margin-bottom:25px;
+font-weight:800;
+}
+
+.hero h1 span{
+background:linear-gradient(to right,var(--blue),var(--light));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:19px;
+line-height:1.9;
+opacity:0.85;
+margin-bottom:35px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+margin-bottom:40px;
+flex-wrap:wrap;
+}
+
+.stats{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.stat{
+padding:25px;
+border-radius:28px;
+min-width:180px;
+}
+
+.stat h2{
+font-size:40px;
+margin-bottom:6px;
+}
+
+.hero-card{
+padding:30px;
+border-radius:35px;
+}
+
+.hero-card img{
+height:520px;
+width:100%;
+object-fit:cover;
+border-radius:28px;
+margin-bottom:24px;
+}
+
+.hero-card h3{
+font-size:42px;
+margin-bottom:8px;
+}
+
+.hero-card h4{
+font-size:20px;
+color:#42ff87;
+margin-bottom:18px;
+}
+
+.hero-card p{
+line-height:1.9;
+}
+
+/* SECTION */
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title span{
+color:var(--light);
+font-weight:700;
+}
+
+.section-title h2{
+font-size:56px;
+margin:16px 0;
+}
+
+.section-title p{
+max-width:760px;
+margin:auto;
+line-height:1.9;
+opacity:0.8;
+}
+
+/* ABOUT */
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.about-image img{
+height:700px;
+object-fit:cover;
+border-radius:35px;
+}
+
+.about-content h2{
+font-size:54px;
+margin:18px 0;
+}
+
+.about-content p{
+line-height:1.9;
+opacity:0.85;
+margin-bottom:20px;
+}
+
+/* SERVICES */
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:26px;
+margin-bottom:80px;
+}
+
+.service-card{
+padding:34px;
+border-radius:34px;
+transition:0.4s;
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+}
+
+.service-icon{
+font-size:50px;
+margin-bottom:18px;
+}
+
+.service-card h3{
+font-size:28px;
+margin-bottom:16px;
+}
+
+.service-card p{
+line-height:1.8;
+opacity:0.82;
+margin-bottom:22px;
+}
+
+.service-card a{
+color:#42ff87;
+font-weight:700;
+}
+
+.service-detail{
+padding:55px;
+border-radius:35px;
+margin-bottom:32px;
+}
+
+.service-detail h2{
+font-size:50px;
+margin-bottom:22px;
+}
+
+.service-detail p{
+line-height:1.9;
+opacity:0.85;
+margin-bottom:30px;
+}
+
+.service-detail ul{
+padding-left:20px;
+}
+
+.service-detail li{
+margin-bottom:16px;
+line-height:1.8;
+}
+
+/* OFFICE */
+
+.office-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.office-grid img{
+height:600px;
+object-fit:cover;
+border-radius:35px;
+}
+
+/* TESTIMONIALS */
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.testimonial{
+padding:35px;
+border-radius:30px;
+}
+
+.stars{
+font-size:24px;
+margin-bottom:16px;
+color:#FFD700;
+}
+
+.testimonial p{
+line-height:1.9;
+opacity:0.85;
+margin-bottom:24px;
+}
+
+.testimonial h4{
+font-size:22px;
+}
+
+/* CONTACT */
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+}
+
+.contact-card{
+padding:45px;
+border-radius:35px;
+}
+
+.contact-card h2{
+font-size:48px;
+margin-bottom:24px;
+}
+
+.contact-card p{
+line-height:1.9;
+margin-bottom:16px;
+opacity:0.85;
+}
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:20px;
+border:none;
+border-radius:18px;
+background:rgba(255,255,255,0.05);
+color:white;
+font-family:inherit;
+font-size:16px;
+}
+
+.contact-form textarea{
+height:180px;
+resize:none;
+}
+
+/* CTA */
+
+.cta{
+padding:70px;
+border-radius:40px;
+text-align:center;
+}
+
+.cta h2{
+font-size:58px;
+margin-bottom:20px;
+}
+
+.cta p{
+max-width:760px;
+margin:auto;
+line-height:1.9;
+opacity:0.85;
+margin-bottom:35px;
+}
+
+/* FOOTER */
+
+footer{
+padding:70px 0;
+border-top:1px solid rgba(255,255,255,0.08);
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:50px;
+}
+
+footer p{
+line-height:1.9;
+opacity:0.8;
+}
+
+footer ul{
+list-style:none;
+}
+
+footer li{
+margin-bottom:14px;
+}
+
+footer a{
+color:white;
+opacity:0.8;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+width:70px;
+height:70px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:32px;
+z-index:999;
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+
+.services-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.testimonial-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:992px){
+
+.hero-grid,
+.about-grid,
+.office-grid,
+.contact-grid,
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero h1{
+font-size:52px;
+}
+
+.section-title h2,
+.about-content h2,
+.cta h2{
+font-size:40px;
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+padding:12px 0;
+}
+
+.navbar{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.logo-group{
+width:100%;
+justify-content:center;
+}
+
+.logo-box{
+width:62px;
+height:62px;
+}
+
+.nav-buttons{
+width:100%;
+justify-content:center;
+}
+
+.nav-buttons .btn{
+padding:12px 22px;
+font-size:14px;
+}
+
+.hero{
+padding-top:220px;
+}
+
+.hero h1{
+font-size:40px;
+text-align:center;
+}
+
+.hero p{
+font-size:16px;
+text-align:center;
+}
+
+.hero-badge{
+font-size:14px;
+display:block;
+text-align:center;
+}
+
+.hero-buttons{
+justify-content:center;
+}
+
+.stats{
+justify-content:center;
+}
+
+.stat{
+min-width:140px;
+padding:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:32px;
+}
+
+.hero-card h3{
+font-size:34px;
+}
+
+.hero-card h4{
+font-size:18px;
+}
+
+.section-title h2{
+font-size:34px;
+}
+
+.service-detail{
+padding:35px 24px;
+}
+
+.service-detail h2{
+font-size:34px;
+}
+
+.cta{
+padding:45px 24px;
+}
+
+.cta h2{
+font-size:36px;
+}
+
+.services-grid{
+grid-template-columns:1fr;
+}
+
+.about-image img,
+.office-grid img,
+.hero-card img{
+height:auto;
+}
+
+.contact-card{
+padding:30px 24px;
+}
+
+.contact-card h2{
+font-size:34px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="container navbar">
+
+<div class="logo-group">
+
+<div class="logo-box">
+<img src="ca-logo.png" alt="">
+</div>
+
+<div class="logo-box">
+<img src="firm-logo.png" alt="">
+</div>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#testimonials">Testimonials</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="nav-buttons">
+
+<a href="tel:+918690611515" class="btn btn-outline">
+Call
+</a>
+
+<a href="https://wa.me/918690611515" class="btn btn-primary">
+WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container hero-grid">
+
+<div>
+
+<div class="hero-badge glass">
+Premium Chartered Accountant Firm In Surat
+</div>
+
+<h1>
+Building Financial Clarity
+<span>For Modern Businesses.</span>
+</h1>
+
+<p>
+Jay Mehta & Co. delivers premium taxation, GST advisory, accounting, audit and corporate consulting solutions for startups, SMEs and enterprises across India.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="btn btn-primary">
+Book Consultation
+</a>
+
+<a href="#services" class="btn btn-outline">
+Explore Services
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat glass">
+<h2>900+</h2>
+<p>Businesses Served</p>
+</div>
+
+<div class="stat glass">
+<h2>9+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat glass">
+<h2>100%</h2>
+<p>Client Satisfaction</p>
+</div>
+
+</div>
+
+</div>
+
+<div>
+
+<div class="hero-card glass">
+
+<img src="jay-mehta.jpg" alt="CA Jay Mehta">
+
+<h3>CA Jay Mehta</h3>
+
+<h4>F.C.A • CMA • B.Com</h4>
+
+<p>
+Professional Chartered Accountant specializing in GST compliance, taxation, audits, accounting and corporate advisory services.
+</p>
+
+<br>
+
+<a href="#contact" class="btn btn-primary">
+Talk To Expert
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>ABOUT US</span>
+
+<h2>Trusted Financial & Business Advisory Experts</h2>
+
+<p>
+Helping businesses simplify taxation, compliance and financial management through strategic and practical solutions.
+</p>
+
+</div>
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img src="office-1.jpg" alt="Office">
+
+</div>
+
+<div class="about-content">
+
+<h2>
+Professional Chartered Accountant Firm
+</h2>
+
+<p>
+Jay Mehta & Co. is a modern Chartered Accountant firm focused on taxation, GST compliance, accounting, audits and strategic financial consulting.
+</p>
+
+<p>
+The firm assists startups, SMEs and corporates in maintaining compliance, optimizing taxes and improving business processes through practical advisory services.
+</p>
+
+<p>
+With deep expertise in Indian regulations and business finance, the firm delivers reliable and growth-focused financial solutions.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="btn btn-primary">
+Schedule Meeting
+</a>
+
+<a href="https://wa.me/918690611515" class="btn btn-outline">
+WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>OUR SERVICES</span>
+
+<h2>Comprehensive Financial Solutions</h2>
+
+<p>
+End-to-end taxation, accounting, compliance and advisory services designed for growing businesses.
+</p>
+
+</div>
+
+<div class="services-grid">
+
+<div class="service-card glass">
+<div class="service-icon">📊</div>
+<h3>GST Advisory</h3>
+<p>GST consultancy including registrations, returns and litigation support.</p>
+<a href="#gst">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">📁</div>
+<h3>Accounting & Bookkeeping</h3>
+<p>Professional bookkeeping and accounting systems for businesses.</p>
+<a href="#accounting">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">💰</div>
+<h3>Income Tax Advisory</h3>
+<p>Strategic income tax planning and compliance services.</p>
+<a href="#tax">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">🌍</div>
+<h3>International Taxation</h3>
+<p>Cross-border taxation and overseas compliance consultancy.</p>
+<a href="#international">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">🏢</div>
+<h3>Corporate Services</h3>
+<p>Corporate law, ROC and company compliance services.</p>
+<a href="#corporate">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">🚀</div>
+<h3>Management Consulting</h3>
+<p>Business consulting and growth strategy solutions.</p>
+<a href="#management">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">🛡️</div>
+<h3>Internal Controls & Audit</h3>
+<p>Professional audit and internal control solutions.</p>
+<a href="#audit">View Details →</a>
+</div>
+
+<div class="service-card glass">
+<div class="service-icon">⚙️</div>
+<h3>Business Process Outsourcing</h3>
+<p>Reliable outsourcing services for finance and compliance.</p>
+<a href="#bpo">View Details →</a>
+</div>
+
+</div>
+
+<!-- SERVICE DETAILS -->
+
+<div id="gst" class="service-detail glass">
+
+<h2>GST Advisory Services</h2>
+
+<p>
+Complete GST consultancy services ensuring smooth compliance, proper planning and reduced litigation risks.
+</p>
+
+<ul>
+<li>GST Registration & Setup</li>
+<li>Monthly & Quarterly Return Filing</li>
+<li>E-Invoicing Assistance</li>
+<li>Input Tax Credit Optimization</li>
+<li>GST Audit Support</li>
+<li>GST Notice Handling</li>
+</ul>
+
+</div>
+
+<div id="accounting" class="service-detail glass">
+
+<h2>Accounting & Bookkeeping</h2>
+
+<p>
+Professional bookkeeping and accounting services helping businesses maintain clarity and financial accuracy.
+</p>
+
+<ul>
+<li>Daily Bookkeeping</li>
+<li>Accounts Finalization</li>
+<li>Payroll Accounting</li>
+<li>Financial Statements</li>
+<li>MIS Reporting</li>
+<li>Cloud Accounting</li>
+</ul>
+
+</div>
+
+<div id="tax" class="service-detail glass">
+
+<h2>Income Tax Advisory</h2>
+
+<p>
+Strategic tax planning and compliance solutions for businesses and individuals.
+</p>
+
+<ul>
+<li>Income Tax Return Filing</li>
+<li>TDS Compliance</li>
+<li>Advance Tax Planning</li>
+<li>Tax Assessments</li>
+<li>Notice Replies</li>
+<li>Tax Saving Strategies</li>
+</ul>
+
+</div>
+
+<div id="international" class="service-detail glass">
+
+<h2>International Taxation</h2>
+
+<p>
+Cross-border taxation and compliance services for global business operations.
+</p>
+
+<ul>
+<li>Transfer Pricing</li>
+<li>DTAA Consultancy</li>
+<li>NRI Taxation</li>
+<li>Foreign Business Structuring</li>
+<li>International Compliance</li>
+<li>Cross Border Advisory</li>
+</ul>
+
+</div>
+
+<div id="corporate" class="service-detail glass">
+
+<h2>Corporate Services</h2>
+
+<p>
+Corporate law and business registration services for startups and enterprises.
+</p>
+
+<ul>
+<li>Company Incorporation</li>
+<li>LLP Registration</li>
+<li>ROC Compliance</li>
+<li>Annual Filings</li>
+<li>Corporate Restructuring</li>
+<li>Secretarial Compliance</li>
+</ul>
+
+</div>
+
+<div id="management" class="service-detail glass">
+
+<h2>Management Consulting</h2>
+
+<p>
+Business consulting services helping organizations improve efficiency and growth.
+</p>
+
+<ul>
+<li>Business Planning</li>
+<li>Operational Consulting</li>
+<li>Growth Strategy</li>
+<li>Startup Advisory</li>
+<li>Financial Planning</li>
+<li>Performance Analysis</li>
+</ul>
+
+</div>
+
+<div id="audit" class="service-detail glass">
+
+<h2>Internal Controls & Audit</h2>
+
+<p>
+Comprehensive audit services improving operational transparency and compliance.
+</p>
+
+<ul>
+<li>Internal Audits</li>
+<li>Financial Audits</li>
+<li>Compliance Reviews</li>
+<li>Risk Assessment</li>
+<li>Internal Controls Review</li>
+<li>Process Audits</li>
+</ul>
+
+</div>
+
+<div id="bpo" class="service-detail glass">
+
+<h2>Business Process Outsourcing</h2>
+
+<p>
+Reliable outsourcing services helping businesses reduce operational workload.
+</p>
+
+<ul>
+<li>Accounting Outsourcing</li>
+<li>Payroll Processing</li>
+<li>Back Office Support</li>
+<li>Compliance Outsourcing</li>
+<li>Virtual CFO Services</li>
+<li>Financial Process Management</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- OFFICE -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<span>OUR OFFICE</span>
+
+<h2>Modern Professional Workspace</h2>
+
+<p>
+Designed to create trust, professionalism and premium client experience.
+</p>
+
+</div>
+
+<div class="office-grid">
+
+<img src="office-2.jpg" alt="Office">
+
+<img src="office-1.jpg" alt="Office">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section id="testimonials">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>CLIENT TESTIMONIALS</span>
+
+<h2>What Clients Say About Us</h2>
+
+<p>
+Trusted by businesses for professional guidance, quick support and reliable financial solutions.
+</p>
+
+</div>
+
+<div class="testimonial-grid">
+
+<div class="testimonial glass">
+
+<div class="stars">★★★★★</div>
+
+<p>
+“Excellent professional service with deep GST and taxation knowledge. Highly responsive and very supportive throughout the process.”
+</p>
+
+<h4>— Business Client</h4>
+
+</div>
+
+<div class="testimonial glass">
+
+<div class="stars">★★★★★</div>
+
+<p>
+“Jay Mehta & Co. helped streamline our accounting and compliance systems. Extremely professional and reliable.”
+</p>
+
+<h4>— Corporate Client</h4>
+
+</div>
+
+<div class="testimonial glass">
+
+<div class="stars">★★★★★</div>
+
+<p>
+“Very knowledgeable CA firm with practical guidance and quick turnaround time. Highly recommended for businesses.”
+</p>
+
+<h4>— Startup Founder</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>CONTACT US</span>
+
+<h2>Let’s Build Your Financial Foundation</h2>
+
+<p>
+Connect with Jay Mehta & Co. for professional taxation and advisory services.
+</p>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-card glass">
+
+<h2>Get In Touch</h2>
+
+<p>📞 +91 86906 11515</p>
+
+<p>📧 info.jaymehta@gmail.com</p>
+
+<p>📍 Surat, Gujarat</p>
+
+<p>🕒 Monday - Saturday : 10 AM - 7 PM</p>
+
+<br>
+
+<a href="https://wa.me/918690611515" class="btn btn-primary">
+Chat On WhatsApp
+</a>
+
+</div>
+
+<div class="contact-card glass">
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<input type="text" placeholder="Phone Number">
+
+<textarea placeholder="Tell us about your requirement"></textarea>
+
+<button class="btn btn-primary">
+Submit Inquiry
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section>
+
+<div class="container">
+
+<div class="cta glass">
+
+<h2>
+Need Professional Financial Guidance?
+</h2>
+
+<p>
+Partner with Jay Mehta & Co. for expert taxation, accounting, compliance and advisory services.
+</p>
+
+<div class="hero-buttons" style="justify-content:center;">
+
+<a href="tel:+918690611515" class="btn btn-primary">
+Call Now
+</a>
+
+<a href="https://wa.me/918690611515" class="btn btn-outline">
+WhatsApp Consultation
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<div class="logo-group">
+
+<div class="logo-box">
+<img src="ca-logo.png">
+</div>
+
+<div class="logo-box">
+<img src="firm-logo.png">
+</div>
+
+</div>
+
+<br>
+
+<p>
+Jay Mehta & Co. is a premium Chartered Accountant firm offering taxation, GST, accounting, audit and business advisory services across India.
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<br>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<br>
+
+<p>+91 86906 11515</p>
+
+<p>info.jaymehta@gmail.com</p>
+
+<p>Surat, Gujarat</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/918690611515" class="whatsapp">
+💬
+</a>
+
+</body>
+</html>
